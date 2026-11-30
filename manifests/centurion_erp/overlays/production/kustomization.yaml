@@ -30,7 +30,7 @@ images:
     newTag: 45645ad935bb57f8dca8668ed0d5322e80d7f8ed
 
   - name: nofusscomputing/centurion-ui
-    newTag: e70b0ee7fb03e040ae7e95f88c09b3e43c13fafa
+    newTag: 0a5864a17c9040a95a15f6fe12fa3fdd786e47e3
 
 labels:
   - includeSelectors: true
