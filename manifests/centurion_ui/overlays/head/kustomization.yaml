@@ -14,7 +14,7 @@ images:
   # This image is intended to be kept up to date with feat-* and dev branch.
   - name: nofusscomputing/centurion-ui
     newName: ghcr.io/nofusscomputing/centurion-ui
-    newTag: f7f34ee480ba53cfbe5a55a17fbcbb7ff70dd23d
+    newTag: 35006fa0d5b80b755755498c6fd3a90be481786d
 
 labels:
   - includeSelectors: true
@@ -22,7 +22,7 @@ labels:
       app.kubernetes.io/instance: cluster
 
   - pairs:
-      app.kubernetes.io/version: '0.16.2_f7f34ee4'
+      app.kubernetes.io/version: '0.16.2_35006fa0'
 
 namespace: centurion-ui
 
