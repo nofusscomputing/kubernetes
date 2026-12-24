@@ -6,9 +6,9 @@
 
 versions:
   centurion_erp:
-    git_sha_version_head: 023f829b561231ffd6eb72042f53558355ae7d58
+    git_sha_version_head: a063733a0aaa433336b3375fd9986e738f94850c
     git_sha_version_latest: 93e76a5c265369ddbc3f686e404e2e6dfe8af94a
-    git_version_head: 023f829b
+    git_version_head: a063733a
     git_version_latest: 1.39.0
   centurion_ui:
     git_sha_version_head: c0c5852d91e240a42dd1aea9156f63a5ebd8ef70
