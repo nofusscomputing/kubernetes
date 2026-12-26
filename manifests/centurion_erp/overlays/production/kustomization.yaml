@@ -27,7 +27,7 @@ generatorOptions:
 #
 images:
   - name: nofusscomputing/centurion-erp
-    newTag: 93e76a5c265369ddbc3f686e404e2e6dfe8af94a
+    newTag: 5b0d0a1a181511a067cc453caab7defa4d9e9b85
 
   - name: nofusscomputing/centurion-ui
     newTag: c0c5852d91e240a42dd1aea9156f63a5ebd8ef70
@@ -38,7 +38,7 @@ labels:
       app.kubernetes.io/instance: cluster
 
   - pairs:
-      app.kubernetes.io/version: '1.39.0'
+      app.kubernetes.io/version: '1.40.1'
 
 namespace: centurion
 
