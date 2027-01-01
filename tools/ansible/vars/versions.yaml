@@ -11,7 +11,7 @@ versions:
     git_version_head: fa9569a9
     git_version_latest: 1.40.0
   centurion_ui:
-    git_sha_version_head: 64df773d70fa743b6ff857023b5510b74d0b7e27
+    git_sha_version_head: 390cd6117201a01a001f1f12c9d2fd5747d47a75
     git_sha_version_latest: c0c5852d91e240a42dd1aea9156f63a5ebd8ef70
-    git_version_head: 64df773d
+    git_version_head: 390cd611
     git_version_latest: 0.17.0
